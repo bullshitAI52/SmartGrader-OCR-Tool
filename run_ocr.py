@@ -53,7 +53,7 @@ def ocr_image(image_path, api_key, base_url):
 if __name__ == "__main__":
     image_path = "/Users/apple/Documents/阅卷助手/input_images/图片/WechatIMG86.jpg"
     # Default values from ocr_app.py
-    api_key = "6cb2698ad8bee94fb7ccd948fade9548e78f83ab"
+    api_key = os.environ.get("OCR_API_KEY", "")
     base_url = "https://aistudio.baidu.com/llm/lmapi/v3"
     
     ocr_image(image_path, api_key, base_url)
